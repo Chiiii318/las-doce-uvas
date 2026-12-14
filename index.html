@@ -367,6 +367,43 @@
       .src-row { background: transparent; border-top: 1px solid var(--hair); border-radius: 0; padding: 8px 0; margin-top: 0; }
       .src-row button:hover { color: var(--acc); }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+      /* Minimal polish: less template, more air; card reveal */
+      body { background:#faf8f1; }
+      html { background:#faf8f1; }
+      .wrap { max-width:680px; }
+      .topbar { padding-top:22px; }
+      .topbar .name { font-size:14px; letter-spacing:.14em; color:var(--cava-faint); font-weight:500; }
+      .stage { padding-top:44px; }
+      .campanadas { font-size:12px; letter-spacing:.34em; color:var(--cava-faint); }
+      h1.title { font-size:clamp(38px,9vw,54px); letter-spacing:.12em; font-weight:600; margin-top:14px; }
+      .clock-zone { width:min(84vw,430px); margin-top:10px; }
+      .clock-face { background:#fffefa; border-color:rgba(35,38,26,.16); box-shadow:0 30px 60px -42px rgba(35,38,26,.45); }
+      .cd { margin-top:40px; }
+      .cd .num { font-weight:500; letter-spacing:.01em; }
+      section { margin-top:72px; padding-top:0; border-top:0; }
+      section > h2::before, section > .sec-head > h2::before { content:none; }
+      .ways > div::before { content:none; }
+      h2 { font-size:22px; font-weight:600; letter-spacing:.06em; }
+      .sec-note { font-size:14px; line-height:1.8; }
+      .btn { font-weight:600; }
+      .origin-photo { border-radius:6px; }
+      .guide-row img { border-radius:6px; }
+      .done-box { border-radius:6px; }
+      /* share-card reveal: grapes settle, light sweeps, download follows */
+      .card-preview { position:relative; width:min(100%,380px); }
+      .card-preview.show img { animation:cardReveal 720ms cubic-bezier(.22,1,.36,1) both; border-radius:10px; box-shadow:0 24px 48px -28px rgba(35,38,26,.5); }
+      .card-preview.show::after { content:""; position:absolute; inset:0; border-radius:10px; pointer-events:none;
+        background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 48%, rgba(169,201,74,.18) 54%, transparent 70%);
+        background-size:250% 100%; animation:cardSweep 900ms ease-out 120ms both; }
+      .card-preview.show .dl { animation:cardDl 420ms ease-out 480ms both; }
+      @keyframes cardReveal { from { opacity:0; transform:translateY(18px) scale(.94) rotate(-1.2deg); filter:blur(6px); } to { opacity:1; transform:none; filter:blur(0); } }
+      @keyframes cardSweep { from { background-position:120% 0; opacity:0; } 25% { opacity:1; } to { background-position:-60% 0; opacity:0; } }
+      @keyframes cardDl { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+      @media (prefers-reduced-motion: reduce) {
+        .card-preview.show img, .card-preview.show .dl { animation:enterFade 300ms ease-out both; }
+        .card-preview.show::after { display:none; }
+      }
     </style>
   </head>
   <body>
@@ -1251,7 +1288,7 @@
           if (!blob) return;
           var url = URL.createObjectURL(blob);
           $("cardImg").src = url; $("cardDl").href = url;
-          $("cardPreview").classList.add("show");
+          var cp=$("cardPreview"); cp.classList.remove("show"); void cp.offsetWidth; cp.classList.add("show");
         }, "image/png");
       }
       function truncate(ctx, text, maxW) {
