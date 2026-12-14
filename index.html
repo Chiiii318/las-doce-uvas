@@ -7,13 +7,13 @@
     <meta name="theme-color" content="#f7f3e8" />
     <link rel="icon" href="data:," />
     <title>十二颗葡萄 · 跨年许愿 | Twelve Grapes · New Year Wishes</title>
-    <meta name="description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish and Japanese." />
+    <meta name="description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish, Japanese and Korean." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="十二颗葡萄 · 跨年许愿 | Twelve Grapes · New Year Wishes" />
-    <meta property="og:description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish and Japanese." />
+    <meta property="og:description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish, Japanese and Korean." />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="十二颗葡萄 · 跨年许愿 | Twelve Grapes · New Year Wishes" />
-    <meta name="twitter:description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish and Japanese." />
+    <meta name="twitter:description" content="The app you use for 36 seconds a year: write 12 wishes, rehearse the bells, and eat one grape per chime at your local midnight — Spain's las doce uvas tradition, in Chinese, English, Spanish, Japanese and Korean." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet" />
@@ -380,6 +380,7 @@
             <option value="en">English</option>
             <option value="es">Español</option>
             <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
           </select>
           <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </label>
@@ -783,13 +784,60 @@
           readyDone: "準備OK · 0時待ち", armedLine: "本番セット完了：予備の鐘は0時直前、最初の鐘は 00:00:00 ちょうど",
           cardHead: "十二のぶどう", cardFoot: "1粒が1か月 · 現地時間の0時に",
           happy: "あけましておめでとうございます"
+        },
+        ko: {
+          title: "열두 알의 포도", d: "일", h: "시간", m: "분", s: "초",
+          cdNote: "새해는 당신의 현지 시간 자정부터 시작됩니다. 첫 종은 당신이 있는 곳의 1월 1일 00:00:00 정각에 울립니다. 스페인의 자정을 기다릴 필요가 없습니다.",
+          speedSlow: "여유롭게 · 종 하나에 5초", speedStd: "전통 방식 · 종 하나에 약 3초",
+          start: "리허설 시작", ready: "준비 완료 · 자정까지 기다리기", end: "종료",
+          safety: "종은 의식의 일부일 뿐입니다. 천천히 씹고, 억지로 삼키지 마세요. 1분 넘게 걸려도 괜찮습니다.",
+          doneSub: "포도 12알, 한 알이 한 달입니다. 새해에 평화와 행운이 가득하길.", doneTitle: "열두 가지 소원", again: "다시 하기",
+          wishesTitle: "열두 가지 소원",
+          wishesNote: "소원은 원하는 방식으로 비세요. 먹기 전에 정해도, 먹으면서 한 알에 하나씩 빌어도, 다 먹은 뒤에 빌어도 됩니다. 열두 가지가 다 다를 필요는 없습니다. 12알 모두 같은 소원이어도 괜찮습니다.",
+          modeEach: "한 알에 소원 하나", modeOne: "같은 소원 × 12", oneWishLabel: "일 년 내내의 소원", oneWishPh: "가장 이루고 싶은 소원",
+          wishPh: "이달의 소원", copyBtn: "소원 목록 복사", copied: "복사됨",
+          copyFallbackHint: "자동 복사가 안 됐습니다. 목록은 여기 있으니 길게 눌러 전체 선택하세요:",
+          cardBtn: "공유 카드 만들기", privShow: "카드에 소원 표시", privBlur: "카드에서 소원 흐리게", privHide: "카드에서 소원 숨기기", cardDl: "이미지 다운로드",
+          timelineTitle: "그날 밤, 시간 순서대로",
+          tl1t: "포도 12알 준비하기", tl1d: "씻어서 차려 두세요. 껍질을 벗기거나 씨를 빼 두어도 괜찮습니다. 이 페이지를 열고 \u201c준비 완료\u201d를 누르세요.",
+          tl2t: "앉아서 쉬기", tl2d: "포도는 손 닿는 곳에, 숨을 고르세요. 볼륨을 올리고, 충전하고, 이 페이지에 머무세요.",
+          tl3t: "예비 종 · cuartos", tl3d: "본 종 전에 예비 종인 cuartos가 울립니다. 아직 시작이 아니니 먹지 마세요. TV 방송에는 이때 1부터 12까지 숫자가 나옵니다.",
+          tl4t: "첫 번째 종", tl4d: "00:00:00 정각, 첫 본 종이 울리면 첫 번째 포도를 먹으세요. 자정 12초 전이 아니라 자정 이후에 시작합니다.",
+          tl5t: "종 하나에 한 알, 다 먹으면 소원 빌기", tl5d: "종을 따라 한 번에 한 알씩, 초를 세지 마세요. 12알을 다 먹으면 눈을 감고 소원을 비세요. 천천히, 1분이 넘어도 괜찮습니다.",
+          origin: "이 풍습은 스페인에서 왔습니다. las doce uvas de la suerte, 행운의 포도 열두 알입니다. 한 알이 새해의 한 달을 뜻하고, 먹으면서 그달의 평화와 행운을 빕니다. 섣달그믐밤, 사람들은 마드리드의 푸에르타 델 솔 광장에 모여 시계탑 종에 맞춰 포도를 먹습니다.",
+          guideTitle: "포도 고르기", g1t: "씨 없는 청포도", g1tag: "첫 번째 선택", g1d: "전통의 백포도에 가장 가깝습니다. 작고 껍질이 얇고 단 것을 고르면 종 리듬을 따라가기 쉽습니다.",
+          g2t: "샤인머스캣", g2d: "괜찮지만 알이 큰 편입니다. 작은 것을 고르세요. 안 그러면 한 알에 약 3초가 빠듯합니다.",
+          g3t: "적포도·보라 포도", g3d: "똑같이 괜찮습니다. 색에 엄격한 규칙은 없습니다. 구할 수 있는 것으로 하세요.",
+          waysTitle: "소원은 자유롭게", w1t: "먹기 전에", w1d: "새해에 가장 이루고 싶은 것을 미리 정해 두세요. 자정에는 종만 따라가면 됩니다.",
+          w2t: "먹으면서", w2d: "한 알에 소원 하나, 종이 울릴 때마다 하나씩.",
+          w3t: "다 먹은 뒤에", w3d: "눈을 감고 이상적인 새해의 삶을 온전히 그려 본 뒤, 조용히 소원을 비세요.",
+          extraTitle: "선택 사항", e1t: "테이블 밑에서 먹기", e1tag: "멕시코·라틴아메리카 변형", e1d: "사랑을 비는 멕시코 등 라틴아메리카의 풍습으로, 스페인 원형과는 관계없습니다. 재미로 해 보는 건 자유지만 필수는 아닙니다.",
+          e2t: "빨간 속옷으로 새해 맞기", e2tag: "스페인 풍습", e2d: "스페인에서는 섣달그믐밤에 빨간 속옷을 입으면 새해의 행운과 사랑이 온다고 전해집니다.",
+          srcTitle: "종소리는 어디서",
+          srcDesc: "이 페이지의 리허설이 광장과 같은 전체 순서(예비 종 + 열두 번)입니다. 연습해 두면 그날 밤 영상을 찾을 필요가 없습니다. 실제 광장 방송은 이렇게 검색하세요:",
+          src1t: "마드리드 광장의 새해 종소리", src2t: "스페인 새해 열두 번의 종(중국어)", src3t: "열두 알 포도 카운트다운", src4t: "푸에르타 델 솔 새해 라이브",
+          srcNote: "종이 없어도 괜찮습니다. 휴대폰 시계를 보고 현지 자정에 시작하면 됩니다. 종은 의식의 일부이지, 소원이 이루어지는지를 정하는 것은 아닙니다.",
+          credits: "사진: 푸에르타 델 솔 — designooor.com · 청포도 — tablemoona.netlify.app · 샤인머스캣 — koolio.net · 적포도 — pinvibe.com",
+          cardAlt: "열두 알 포도 소원 공유 카드", heroAlt: "섣달그믐밤 마드리드 푸에르타 델 솔 광장, 시계는 자정", grapesAlt: "덩굴에 달린 청포도", muscatAlt: "샤인머스캣 한 송이", redAlt: "적포도 한 송이",
+          docTitle: "열두 알의 포도 · 새해 소원 | Twelve Grapes · New Year Wishes",
+          progress: "{n} / 12 작성됨", phaseIdle: "종 하나에 한 알",
+          idleHint: "시계의 포도를 누르면 먹을 수 있습니다. 아래에 소원을 쓰고 리허설을 시작하세요.",
+          cuartosT: "예비 종 · cuartos", cuartosD: "아직 아닙니다. 먹지 마세요. 첫 본 종이 첫 번째 포도입니다.",
+          bellOf: "{n}번째 종", eatHint: "{n}번째 포도를 먹고 소원을 떠올리세요",
+          afterBells: "열두 번의 종이 끝났습니다", afterHint: "남은 것은 천천히 다 먹으세요.",
+          eaten: "{n} / 12 먹음", defWish: "평화와 행운",
+          rsAudioOk: "✓ 소리 켜짐", rsWakeOk: "✓ 화면이 켜진 채 유지됩니다", rsWakeNo: "화면 켜짐 유지가 안 됩니다. 자동 잠금을 가장 길게 설정하세요",
+          rsTips: "자정 전에: 충전, 볼륨 올리기, 이 페이지에 머무르기, 화면 잠그지 않기",
+          readyDone: "준비 완료 · 자정 대기 중", armedLine: "본 순서 준비 완료: 예비 종은 자정 직전, 첫 종은 00:00:00 정각",
+          cardHead: "열두 알의 포도", cardFoot: "한 알이 한 달 · 현지 자정에",
+          happy: "새해 복 많이 받으세요"
         }
       };
-      var LOCALES = { zh: "zh-CN", en: "en-US", es: "es-ES", ja: "ja-JP" };
+      var LOCALES = { zh: "zh-CN", en: "en-US", es: "es-ES", ja: "ja-JP", ko: "ko-KR" };
       var lang = "zh";
       (function () {
         var n = (navigator.language || "en").toLowerCase();
-        lang = n.indexOf("zh") === 0 ? "zh" : n.indexOf("es") === 0 ? "es" : n.indexOf("ja") === 0 ? "ja" : n.indexOf("en") === 0 ? "en" : "en";
+        lang = n.indexOf("zh") === 0 ? "zh" : n.indexOf("es") === 0 ? "es" : n.indexOf("ja") === 0 ? "ja" : n.indexOf("ko") === 0 ? "ko" : n.indexOf("en") === 0 ? "en" : "en";
       })();
       function T(k) { return (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k; }
       function fmt(k, n) { return T(k).replace("{n}", n); }
